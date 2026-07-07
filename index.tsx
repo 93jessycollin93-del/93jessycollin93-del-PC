@@ -4,6 +4,7 @@
  */
 import React, { useState, useEffect } from 'react';
 import ReactDOM from 'react-dom/client';
+import { Analytics } from '@vercel/analytics/react';
 import { App } from './App';
 import { initializeGlobalState } from './lib/persist';
 
@@ -33,6 +34,7 @@ const RootApp = () => {
     return (
         <React.StrictMode>
             <App />
+            <Analytics />
         </React.StrictMode>
     );
 };
